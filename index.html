@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#10251f">
+<title>Pocket Pitch — Arcade Football</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shell">
+<header><div class="brand"><div class="mark">⚽</div><div><h1>POCKET PITCH</h1><div class="sub">Small field. Big moments.</div></div></div><div class="pill">ARCADE FOOTBALL · v1.0</div></header>
+<div class="stage">
+<canvas id="game" width="960" height="600" aria-label="Pocket Pitch football game"></canvas>
+<div class="hud"><div class="score"><span class="team home">MINT</span><span class="goals" id="homeScore">0</span><span style="color:#819688">:</span><span class="goals" id="awayScore">0</span><span class="team away">EMBER</span></div><div class="clock" id="clock">90</div></div>
+<div class="overlay" id="overlay"><div class="panel"><div class="eyebrow">Welcome to the pitch</div><h2>POCKET<br>PITCH</h2><p>A fast little football showdown. Outsmart the keeper, find your angle, and put it in the net.</p><div class="actions"><button id="startBtn">PLAY vs CPU</button><button class="secondary" id="twoBtn">2 PLAYERS</button></div><p style="font-size:11px;margin:18px 0 0">P1: WASD + SPACE &nbsp; · &nbsp; P2: ARROWS + ENTER</p></div></div>
+</div>
+<div class="bottom"><div class="desktop-help">Move <span class="key">W A S D</span> &nbsp; Shoot <span class="key">SPACE</span> &nbsp; Sprint <span class="key">SHIFT</span></div><div>First to lead when the clock hits zero wins.</div><div>Made for the web ✦</div></div>
+<div class="mobile">
+<div class="pad" data-player="1"><button class="up" data-key="w">▲</button><button class="left" data-key="a">◀</button><button class="down" data-key="s">▼</button><button class="right" data-key="d">▶</button></div>
+<button class="shoot" data-key=" ">KICK</button>
+</div>
+</div>
+  <script src="script.js" defer></script>
+</body>
+</html>
